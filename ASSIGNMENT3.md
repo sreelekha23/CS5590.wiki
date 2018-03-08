@@ -11,3 +11,7 @@ SCREENSHOTS
 ![](https://github.com/sreelekha23/CS5590/blob/master/ASSIGNMENT3/DOCUMENTATION/youtube3.PNG)
 
 ![](https://github.com/sreelekha23/CS5590/blob/master/ASSIGNMENT3/DOCUMENTATION/youtube4.PNG)
+
+TWITTER API
+![](https://github.com/sreelekha23/CS5590/blob/master/ASSIGNMENT3/DOCUMENTATION/tree2.PNG)
+![](https://github.com/sreelekha23/CS5590/blob/master/ASSIGNMENT3/DOCUMENTATION/treejs.PNG)
