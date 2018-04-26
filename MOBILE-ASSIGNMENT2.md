@@ -8,4 +8,4 @@ A mobile  application that recognizes the facial features in a given picture and
 
 ![](https://github.com/sreelekha23/CS5590/blob/master/MOBILE%20ASSIGNMENT2/DOCUMENTATION/FACEDETECTION%20HOME.jpeg)
 ![](https://github.com/sreelekha23/CS5590/blob/master/MOBILE%20ASSIGNMENT2/DOCUMENTATION/FACEDETECTION1.jpeg)
-![](https://github.com/sreelekha23/CS5590/blob/master/MOBILE%20ASSIGNMENT2/DOCUMENTATION/FACEDETECTION%20HOME.jpeg)
+![](https://github.com/sreelekha23/CS5590/blob/master/MOBILE%20ASSIGNMENT2/DOCUMENTATION/FACEDETECTION2.jpeg)
